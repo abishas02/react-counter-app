@@ -1,0 +1,24 @@
+
+/* App.css */
+body {
+  width: 100vw;
+  height: 100vh;
+  background: linear-gradient(#23a6d5 ) ;
+  
+  
+  /* Make the background very large */
+  background-size: 400% 400%;
+
+}
+
+@keyframes gradientBG {
+  0% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+  100% {
+    background-position: 0% 50%;
+  }
+}
